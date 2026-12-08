@@ -1,0 +1,22 @@
+module.exports = {
+  CREATED: 201,
+  JWT_EXPIRES_IN: '7d',
+  SALT_ROUNDS: 10,
+  RATE_LIMIT_WINDOW_MS: 15 * 60 * 1000,
+  RATE_LIMIT_MAX_REQUESTS: 300,
+  MESSAGES: {
+    authRequired: 'Se requiere autorización',
+    invalidToken: 'Token inválido o vencido',
+    wrongCredentials: 'Correo electrónico o contraseña incorrectos',
+    emailTaken: 'Ya existe una cuenta con ese correo electrónico',
+    alreadySaved: 'Ya guardaste esta obra',
+    userNotFound: 'Usuario no encontrado',
+    artworkNotFound: 'Obra guardada no encontrada',
+    forbiddenDelete: 'Solo puedes eliminar tus propias obras guardadas',
+    invalidData: 'Datos de la solicitud no válidos',
+    routeNotFound: 'Recurso solicitado no encontrado',
+    serverError: 'Ha ocurrido un error en el servidor',
+    tooManyRequests: 'Demasiadas solicitudes, inténtalo más tarde',
+    artworkDeleted: 'Obra eliminada',
+  },
+};
