@@ -13,10 +13,11 @@ const { requestLogger } = require('./middlewares/logger');
 const app = express();
 
 app.set('trust proxy', 1);
+// El registro va primero para incluir también las solicitudes con JSON mal formado
+app.use(requestLogger);
 app.use(helmet());
 app.use(cors({ origin: allowedOrigins }));
 app.use(express.json());
-app.use(requestLogger);
 app.use(rateLimiter);
 
 app.use(routes);
